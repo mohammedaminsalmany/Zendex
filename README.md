@@ -19,6 +19,8 @@ Neither one needs an account, a sign-in, or a server.
 
 Open `zendex_v2.0.0.apk` on the phone and allow installation from your browser or file manager when Android asks — Zendex is distributed here directly, not through Google Play. It runs on Android 7.0 (API 24) and newer, and the interface, stories and images are laid out for phones.
 
+> If you still have the 1.0 build installed, it stays as its own app: 1.0 was a WebView wrapper under `co.median.android.krldrmj`, while 2.0 is a native app under `app.zendex.news`. Installing 2.0 does not replace 1.0 — uninstall the old one whenever you like.
+
 **Web** — `index.html` is the whole app. Open it in a browser, or put it on any static host (GitHub Pages, Netlify, an S3 bucket, your own server) and open the URL on a phone. Add it to the home screen from the browser menu to run it full-screen.
 
 ## Sources
