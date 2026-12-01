@@ -1,0 +1,6 @@
+{
+  "name": "Zendex",
+  "description": "Live tech news reader aggregating public RSS and Atom feeds from The Verge, TechCrunch, Ars Technica, Wired, Engadget, Hacker News, and custom sources with offline reading, search, and reader mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Zendex</string>
+    <string name="nav_latest">Home</string>
+    <string name="nav_saved">Saved</string>
+    <string name="nav_settings">Profile</string>
+    <string name="search_label">Search stories</string>
+    <string name="search_placeholder">Search news, sources, topics</string>
+    <string name="search_cancel">Cancel</string>
+    <string name="search_clear">Clear search</string>
+    <string name="search_recent">Recent</string>
+    <string name="search_trending">Trending topics</string>
+    <string name="search_empty_title">Search every story</string>
+    <string name="search_empty_body">Look up a company, product, topic or source.</string>
+    <string name="saved_empty_title">No saved stories yet</string>
+    <string name="saved_empty_body">Tap the bookmark on any story to keep it here, even offline.</string>
+    <string name="settings_title">Profile</string>
+    <string name="settings_subtitle">Filter, appearance and news sources</string>
+    <string name="settings_show_from">Show stories from</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_sources">Sources</string>
+    <string name="settings_add_feed">Add an RSS feed</string>
+    <string name="settings_feed_hint">Any RSS or Atom feed works, in any language.</string>
+    <string name="settings_disclaimer">Stories come from each publisher\'s public RSS feed. Tap Read full story to open the article on the publisher\'s site. Saved stories and settings stay on this device.</string>
+    <string name="reader_text_size">Text size</string>
+    <string name="reader_mode_title">Reading mode</string>
+    <string name="reader_mode_sub">Warm paper and a serif font</string>
+    <string name="read_full_story">Read full story</string>
+    <string name="copy_story">Copy story</string>
+    <string name="share_link">Share link</string>
+    <string name="save_story">Save story</string>
+    <string name="remove_saved">Remove from saved</string>
+    <string name="back_to_top">Back to top</string>
+    <string name="refresh">Refresh</string>
+    <string name="offline_title">You\'re offline</string>
+    <string name="try_again">Try again</string>
+</resources>
