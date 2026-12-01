@@ -25,7 +25,7 @@ Open `zendex_v2.0.0.apk` on the phone and allow installation from your browser o
 
 Stories are read live from each publisher's own public feed:
 
-| Source | Feed | |
+| Source | Feed | Default |
 | --- | --- | --- |
 | The Verge | `theverge.com/rss/index.xml` | on |
 | TechCrunch | `techcrunch.com/feed` | on |
